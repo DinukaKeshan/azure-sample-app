@@ -1,0 +1,15 @@
+{
+  "name": "azure-sample-app",
+  "version": "1.0.0",
+  "description": "Simple Node.js Express sample app for learning Azure App Service deployment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
