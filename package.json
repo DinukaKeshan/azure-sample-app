@@ -1,7 +1,7 @@
 {
   "name": "azure-sample-app",
-  "version": "1.0.0",
-  "description": "Simple Node.js Express sample app for learning Azure App Service deployment",
+  "version": "1.1.0",
+  "description": "Node.js Express + Azure Cosmos DB sample app for learning Azure deployment",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
@@ -10,6 +10,8 @@
     "node": "22.x"
   },
   "dependencies": {
+    "@azure/cosmos": "^4.3.0",
+    "dotenv": "^16.4.7",
     "express": "^4.21.2"
   }
 }
